@@ -1,0 +1,34 @@
+# +===========================================================================+
+# |888'Y88 888                             d8                          Y8b Y8P|
+# |888 ,'Y 888  ,e e,  Y8b Y888P  ,"Y88b   88    e88 88e  888,8,  dP"Y  Y8b Y |
+# |888C8   888 d88 88b  Y8b Y8P  "8" 888 d88888 d888 888b 888 "  C88b    Y8b  |
+# |888 ",d 888 888   ,   Y8b "   ,ee 888   88   Y888 888P 888     Y88D  e Y8b |
+# |888,d88 888  "YeeP"    Y8P    "88 888   88    "88 88"  888    d,dP  d8b Y8b|
+# +===========================================================================+
+#
+# By Enttbot
+# By Enttbot
+
+# DO NOT TOUCH THIS
+config-version: 1
+# DO NOT TOUCH THIS
+
+prefix: "&x&f&f&4&8&0&0&l→&x&f&3&4&6&0&4&lᴇ&x&e&8&4&4&0&8&lʟ&x&d&c&4&2&0&c&lᴇ&x&d&0&4&0&1&0&lᴠ&x&c&5&3&e&1&4&lᴀ&x&b&9&3&c&1&8&lᴛ&x&a&d&3&9&1&b&lᴏ&x&a&2&3&7&1&f&lʀ&x&9&6&3&5&2&3&lѕ&x&8&a&3&3&2&7X&X&7&f&3&1&2&b&l← &r"
+
+flooring:
+  action-bar: "&e[&7D&eC&5U&e]" # D = UNDER (DOWN) | C = CURRENT | U = UPPER
+  upper: "▲"
+  current: "⌂"
+  lower: "▼"
+
+errors:
+  no_perms: "&cYou don't have permissions to use commands."
+  player_not_found: "&cPlayer $$ph1$$ not found."
+  specify_player: "&cSpecify a player: &e/elevatorsx give <player>"
+  invalid_elevator_block: "&cThe configured elevator block is invalid."
+
+commands:
+  usage: "&eUsage: &f/elevatorsx <give|reload>"
+  elevator_given: "&aElevator block given to &e$$ph1$$&a."
+  elevator_received: "&aYou received an elevator block."
+  reloaded: "&aPlugin files reloaded successfully."

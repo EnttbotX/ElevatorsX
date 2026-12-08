@@ -1,0 +1,32 @@
+# +===========================================================================+
+# |888'Y88 888                             d8                          Y8b Y8P|
+# |888 ,'Y 888  ,e e,  Y8b Y888P  ,"Y88b   88    e88 88e  888,8,  dP"Y  Y8b Y |
+# |888C8   888 d88 88b  Y8b Y8P  "8" 888 d88888 d888 888b 888 "  C88b    Y8b  |
+# |888 ",d 888 888   ,   Y8b "   ,ee 888   88   Y888 888P 888     Y88D  e Y8b |
+# |888,d88 888  "YeeP"    Y8P    "88 888   88    "88 88"  888    d,dP  d8b Y8b|
+# +===========================================================================+
+#
+# By Enttbot
+
+# DO NOT TOUCH THIS
+config-version: 1
+# DO NOT TOUCH THIS
+
+updater:
+  enabled: true
+  advert-permission: "elevatorsx.admin"
+
+elevator:
+  block: IRON_BLOCK
+  max-vertical-distance: 32 # max vertical distance between 2 elevators
+
+  # Available sounds (Cross-version compatible via XSound):
+  # https://github.com
+  # Or check the official Spigot list: https://spigotmc.org
+  # Format: "SOUND_NAME, volume, pitch" (or just "SOUND_NAME")
+  sound:
+    up: "ENTITY_EXPERIENCE_ORB_PICKUP"
+    down: "BLOCK_IRON_PLACE"
+
+  name: "&2Elevator"
+  lore: []

@@ -1,0 +1,26 @@
+main: x.Entt.ElevatorsX.EX
+name: "ElevatorsX"
+version: 1.0.0
+api-version: "1.13"
+authors: [Enttbot]
+
+permissions:
+  elevatorsx.*:
+    default: op
+    description: "Access to all EX perms."
+    children:
+      elevatorsx.use: true
+      elevatorsx.admin: true
+
+  elevatorsx.admin:
+    default: op
+    description: "Gives you access to commands"
+
+  elevatorsx.use:
+    default: op
+    description: "Allows you to use elevators"
+
+commands:
+  elevatorsx:
+    aliases: [ elevators , ex ]
+    description: "Allows you to reload the plugin files"
